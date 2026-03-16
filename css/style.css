@@ -1,0 +1,92 @@
+body{
+font-family: Arial, Helvetica, sans-serif;
+margin:0;
+background:#1e1e1e;
+color:#e4e4e4;
+}
+
+/* header */
+
+header{
+text-align:center;
+padding:40px 20px;
+background:#121212;
+border-bottom:1px solid #333;
+}
+
+header h1{
+margin:0;
+font-size:32px;
+}
+
+/* sections */
+
+section{
+max-width:800px;
+margin:auto;
+padding:40px 20px;
+}
+
+/* profil */
+
+.profil{
+text-align:center;
+}
+
+.profil img{
+width:140px;
+height:140px;
+border-radius:50%;
+object-fit:cover;
+margin-bottom:20px;
+border:3px solid #444;
+}
+
+/* titres */
+
+h2{
+margin-bottom:20px;
+color:#ffffff;
+}
+
+/* apprentissage */
+
+.apprentissage ul{
+list-style:none;
+padding:0;
+display:flex;
+flex-wrap:wrap;
+gap:10px;
+justify-content:center;
+}
+
+.apprentissage li{
+background:#2b2b2b;
+padding:8px 14px;
+border-radius:5px;
+}
+
+/* projets */
+
+.projets{
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+.carte{
+background:#2a2a2a;
+padding:18px;
+border-radius:6px;
+border:1px solid #333;
+}
+
+/* footer */
+
+footer{
+text-align:center;
+padding:25px;
+background:#121212;
+border-top:1px solid #333;
+font-size:14px;
+}
